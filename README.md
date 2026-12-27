@@ -1,5 +1,7 @@
 # திருவிவிலியம் — Bible in Tamil (Mobile Web App)
 
+**Live:** https://bibleintamil.vercel.app
+
 An offline-capable mobile web app built from the entire contents of **bibleintamil.com**.
 
 ## What's inside
